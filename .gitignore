@@ -1,11 +1,13 @@
-# GitHub allowlist: source code and README files only.
+# GitHub allowlist: article experiments, source code and README files only.
 # Add other source extensions explicitly when they are introduced.
 *
-!*/
-!.gitignore
-!README.md
-!*.sql
-!*.py
+!/.gitignore
+!/README.md
+!/articles/
+!/articles/**/
+!/articles/**/README.md
+!/articles/**/*.sql
+!/articles/**/*.py
 
 # Local-only study material, conversations, and credentials
 .local/

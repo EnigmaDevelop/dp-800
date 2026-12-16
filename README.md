@@ -1,34 +1,23 @@
-# DP-800: SQL + AI Engineering Lab
+# Labs and Experiments for Technical Articles
 
-A modular learning and engineering portfolio for **DP-800: Developing AI-Enabled Database Solutions**. This GitHub repository contains source code and README runbooks. Article manuscripts, publication visuals, study notes and private conversations stay local.
+A collection of reproducible labs and experiments accompanying technical articles. Each package contains executable code and a README explaining the scenario, target platform, run order, observed results and limitations.
 
 > Work in progress. The repeatable-load experiment has six observed functional outcomes documented in its README. No performance benchmark is claimed.
 
-## Explore
+## Experiments
 
-| Area | Contents |
+| Package | Contents |
 | --- | --- |
-| [Modules](modules/README.md) | Exam-aligned topics and practical deliverables |
-| [Getting started](labs/00-environment/README.md) | Environment checks and first learning exercise |
-| [SQL practice workshop](labs/02-sql-practice/README.md) | Synthetic data, independent exercises and a practical assessment |
-| [Subscription analytics workshop](labs/03-subscription-analytics/README.md) | Real-data source research and cancellation-analysis business assignments |
-| [Synthetic subscription lab](labs/04-synthetic-subscriptions/README.md) | Small fictional subscription histories and practical cancellation/billing assignments |
-| [Capstone](capstone/README.md) | A synthetic support-ticket database and search application |
-| [Article code](articles/README.md) | Executable experiments and README runbooks accompanying technical writing |
+| [Repeatable SQL loads](articles/01-repeatable-sql-loads/README.md) | Telecom fixture, changed-row upsert, replay, transactional interruption, recovery and reconciliation |
 
-## Learning cycle
+## Repository scope
 
-1. Explain a concept and the problem it solves.
-2. Predict the behavior of a small example before running it.
-3. Execute a lab on a documented platform.
-4. Explain the result and a plausible alternative.
-5. Answer original scenario questions and revisit mistakes.
-6. Publish an engineering explanation only after validating its claims.
+Public experiment packages live under [articles/](articles/README.md). Only their source code and README documentation are included, alongside this root README and the Git exclusion rules.
 
-Published repository documentation and code comments use English. Article drafts also use English but are maintained locally. Guided teaching and discussion can use Turkish while preserving English technical terminology.
+Article manuscripts, publication visuals, editorial planning, personal study labs, notes, conversations and assistant configuration are maintained locally. Repository documentation and code comments use English.
 
 ## Platforms
 
-Fabric SQL Database is the initial hands-on target. SQL Server and Azure SQL remain relevant to the exam. A successful run on one platform does not establish support on another. Each lab must record its platform, version or service context, prerequisites, and limitations.
+Fabric SQL Database is the first experiment's target. A successful run on one platform does not establish support on another. Follow each package's prerequisites and runbook, including reset points and deliberately injected failures. Use a learning environment and synthetic data.
 
-This is independent educational material. Microsoft documentation is the authority for current exam scope. Practice questions are original learning exercises, not recalled exam questions.
+These are independent educational experiments, with their operational and verification limits documented in the package READMEs.
