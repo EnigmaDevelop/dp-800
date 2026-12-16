@@ -1,8 +1,8 @@
 # Labs and Experiments for Technical Articles
 
-A collection of reproducible labs and experiments accompanying technical articles. Each package contains executable code and a README explaining the scenario, target platform, run order, observed results and limitations.
+I use this repository to share the labs and experiments behind my technical articles. Each package includes executable code and a README explaining the scenario, platform, run order, results and limitations.
 
-> Work in progress. The repeatable-load experiment has six observed functional outcomes documented in its README. No performance benchmark is claimed.
+My first experiment explores repeatable SQL loads in Fabric SQL Database. I tested first apply, replay, two interruption scenarios, recovery and reconciliation; the package README records the results.
 
 ## Experiments
 
@@ -14,7 +14,7 @@ A collection of reproducible labs and experiments accompanying technical article
 
 Public experiment packages live under [articles/](articles/README.md). Only their source code and README documentation are included, alongside this root README and the Git exclusion rules.
 
-Article manuscripts, publication visuals, editorial planning, personal study labs, notes, conversations and assistant configuration are maintained locally. Repository documentation and code comments use English.
+I keep article manuscripts and publication visuals outside this repository. The code comments and README documentation are in English.
 
 ## Platforms
 

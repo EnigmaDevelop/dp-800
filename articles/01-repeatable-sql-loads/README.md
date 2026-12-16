@@ -1,8 +1,8 @@
 # Repeatable SQL Loads — Telecom Lab
 
-A small T-SQL experiment in **Fabric SQL Database** covering changed-row upserts, same-batch replay, transactional failure handling and source–target reconciliation.
+I built this T-SQL experiment in **Fabric SQL Database** to explore what happens when a customer load succeeds, fails between writes or receives the same batch again.
 
-This GitHub package contains executable SQL and README documentation. Article manuscripts, publication visuals, editorial planning and private study notes remain local.
+The SQL files cover changed-row upserts, same-batch replay, transactional failure handling and source–target reconciliation. This README and the runbook explain how to reproduce the experiment.
 
 ## Run the experiment
 
@@ -23,7 +23,7 @@ The fixture represents one current subscription per customer. A multi-line telec
 
 ## Observed functional outcomes
 
-Supplied result captures documented these six core outcomes:
+I ran the following scenarios in Fabric SQL Database and recorded these results:
 
 | Scenario | Outcome | Updates | Inserts |
 | --- | --- | ---: | ---: |
@@ -36,9 +36,9 @@ Supplied result captures documented these six core outcomes:
 
 Both injected failures used error 51150. Reconciliation reported source rows 4, target rows within source scope 4, and total target rows 5. The additional target-only customer was retained deliberately.
 
-Counts describe this fixture, not fixed production acceptance thresholds. Failed transactional counters are NULL because attempted actions are not committed writes. The engine capture identified `EngineEdition = 12` and build label `Microsoft SQL Azure (RTM) - 12.0.2000.8`.
+These counts describe my sample data; I do not use fixed update or insert counts as production acceptance thresholds. Failed transactional counters are NULL because attempted actions are not committed writes. My database reported `EngineEdition = 12` and the build label `Microsoft SQL Azure (RTM) - 12.0.2000.8`.
 
-These observations come from the author's supplied SQL result captures. They do not establish execution of every later code revision, concurrency safety, performance improvements or production readiness. Reconciliation runs after commit and cannot undo an earlier committed load.
+I tested the functional behaviour above with a fixed batch and one writer. I did not benchmark performance or test concurrent loads, and these results do not cover subsequent code changes. The reconciliation step runs after commit, so a failed check cannot undo the earlier load.
 
 ## Technical references
 

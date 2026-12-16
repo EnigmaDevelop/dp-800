@@ -1,14 +1,14 @@
 # Run the telecom load one step at a time
 
-**Status: the author's supplied result captures document six core functional outcomes; see the [package README](../README.md#observed-functional-outcomes). Local package checks are structural checks, not a fresh SQL execution or proof that every later revision was rerun.**
+I used this sequence to test first apply, replay, interruption with and without a transaction, recovery and reconciliation in Fabric SQL Database. My results are in the [package README](../README.md#observed-functional-outcomes).
 
 Target: a learning **SQL database in Microsoft Fabric**, using its writable database connection. Do not select a Lakehouse SQL analytics endpoint. The experiment represents the target-application step of a nightly telecom load; it does not connect to a real operator, schedule a job or construct a complete warehouse.
 
 ## Data and isolation
 
-The files create four tables and one procedure in the isolated `article_loads` schema. Existing `dbo`, `churnlab`, `practice` and personal temp tables are not changed.
+I keep the experiment in an isolated `article_loads` schema containing four tables and one procedure. The scripts operate on that schema.
 
-A persistent demo schema lets you open separate query tabs or sessions between steps. This is a change from the earlier single-session temporary-table experiment.
+I use persistent demo tables so you can open separate query tabs or sessions between steps.
 
 The scripts require no pre-existing transaction and set IMPLICIT_TRANSACTIONS OFF where appropriate. Use one writer and keep the staged source fixed throughout the experiment.
 
@@ -52,4 +52,4 @@ Keep the exact message, file name, target database and last successful step. Do 
 
 ## Recording a run
 
-Record the script revision, date, actual engine, result sets and expected-versus-observed behavior. The scripts and documentation are ready for review; no execution receipt has been fabricated. See the [package README](../README.md#observed-functional-outcomes). Keep private run records locally.
+When repeating the experiment, record the commit, execution date, database engine and actual results. Compare them with the outcomes in the [package README](../README.md#observed-functional-outcomes). Recording the revision helps distinguish the code you ran from later changes.
