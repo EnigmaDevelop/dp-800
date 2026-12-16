@@ -1,0 +1,47 @@
+# GitHub allowlist: source code and README files only.
+# Add other source extensions explicitly when they are introduced.
+*
+!*/
+!.gitignore
+!README.md
+!*.sql
+!*.py
+
+# Local-only study material, conversations, and credentials
+.local/
+private/
+conversations/
+transcripts/
+.env
+.env.*
+*.pem
+*.pfx
+*.key
+*.publish.xml
+*.publishsettings
+
+# Machine-specific assistant configuration; never bulk-add these
+.agents/
+.codex/
+AGENTS.md
+**/AGENTS.md
+SKILL.md
+**/SKILL.md
+
+# Editors, build output, and caches
+.vs/
+.vscode/
+**/bin/
+**/obj/
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
+
+# Unreviewed raw outputs; publish only reviewed evidence in lab folders
+artifacts/
+*.log
+
+# Architecture/article planning has no executable package yet.
+articles/02-sql-loading-architecture/
+articles/03-fabric-repeatable-load/
